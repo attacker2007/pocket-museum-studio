@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#282334">
+  <meta name="description" content="A playful, local-first exhibition studio for everyday objects.">
+  <title>Pocket Museum — Exhibition Studio</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#gallery" aria-label="Pocket Museum home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M7 31h26M10 28V16l10-8 10 8v12M15 28V18h10v10M19 28v-6h2v6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="m6 15 14-11 14 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span><strong>Pocket Museum</strong><small>EXHIBITION STUDIO</small></span>
+      </a>
+      <div class="nav-label">THE MUSEUM</div>
+      <nav id="nav" aria-label="Museum navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="local-icon" aria-hidden="true">◈</div>
+        <div><strong>Local workspace</strong><small>Saved on this device</small></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><div class="crumb"><span>Workspace</span><span class="chevron">›</span><strong id="crumb">Gallery</strong></div><div class="top-right"><span class="status-dot"></span> Private workspace</div></header>
+      <main id="main" tabindex="-1"></main>
+      <footer class="footer"><span>POCKET MUSEUM STUDIO</span><span>Made for curious minds ✳</span></footer>
+    </div>
+  </div>
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input id="import" type="file" accept=".json,application/json" hidden>
+  <script src="art.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
